@@ -28,7 +28,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint2.Task4.V12.Test
 
             double expected =
                 (3 * Math.Pow(x, 2) - Math.Pow(Math.Cos(y), 2) + 10) /
-                (Math.Pow(y, 2) - Math.Pow(Math.Sin(x), 2) + 12);
+                (Math.Pow(y, 2) - Math.Sin(Math.Pow(x, 2)) + 12);
 
             double actual = ds.Calculate(x, y);
 
@@ -45,7 +45,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint2.Task4.V12.Test
 
             double expected =
                 (3 * Math.Pow(x, 2) - Math.Pow(Math.Cos(y), 2) + 10) /
-                (Math.Pow(y, 2) - Math.Pow(Math.Sin(x), 2) + 12);
+                (Math.Pow(y, 2) - Math.Sin(Math.Pow(x, 2)) + 12);
 
             double actual = ds.Calculate(x, y);
 
@@ -53,5 +53,3 @@ namespace Tyuiu.GorbatenkoKR.Sprint2.Task4.V12.Test
         }
     }
 }
-    
-
