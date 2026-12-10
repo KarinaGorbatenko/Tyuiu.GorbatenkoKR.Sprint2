@@ -20,6 +20,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint2.Task1.V8.Test
                 false,
                 true,
                 false,
+                false,
                 false
             };
 

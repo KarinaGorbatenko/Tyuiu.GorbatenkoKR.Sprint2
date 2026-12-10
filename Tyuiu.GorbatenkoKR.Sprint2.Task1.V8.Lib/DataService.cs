@@ -11,7 +11,8 @@ namespace Tyuiu.GorbatenkoKR.Sprint2.Task1.V8.Lib
                 (a < b) & (c > d),
                 (a + c <= b + c) || (c + d >= d + d),
                 (a + d != b + d) && false,
-                false | false ^ false
+                false | false,
+                false ^ false
             };
 
             return result;
