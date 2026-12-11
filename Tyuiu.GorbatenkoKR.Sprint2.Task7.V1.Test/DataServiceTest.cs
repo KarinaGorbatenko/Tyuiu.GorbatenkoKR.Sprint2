@@ -36,7 +36,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint2.Task7.V1.Test
 
             bool result = ds.CheckDotInShadedArea(x, y);
 
-            Assert.AreEqual(false, result);
+            Assert.AreEqual(true, result);
         }
 
         [TestMethod]
@@ -70,6 +70,17 @@ namespace Tyuiu.GorbatenkoKR.Sprint2.Task7.V1.Test
             bool result = ds.CheckDotInShadedArea(x, y);
 
             Assert.AreEqual(true, result);
+        }
+
+        [TestMethod]
+        public void TestMethod7()
+        {
+            double x = 0.8;
+            double y = 0.5;
+
+            bool result = ds.CheckDotInShadedArea(x, y);
+
+            Assert.AreEqual(false, result);
         }
     }
 }

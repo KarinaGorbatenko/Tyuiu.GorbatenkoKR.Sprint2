@@ -5,9 +5,8 @@ namespace Tyuiu.GorbatenkoKR.Sprint2.Task7.V1.Lib
     {
         public bool CheckDotInShadedArea(double x, double y)
         {
-            return (x * x + y * y <= 1) &&
-           (y > x) &&
-           (y >= -x);
+            return (x * x + y * y <= 1) && (y >= Math.Abs(x));
+
         }
     }
 }
